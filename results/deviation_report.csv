@@ -1,0 +1,85 @@
+condition,replicate,feature,reference_value,experiment_value,percent_change,direction,classification
+Glutamate 1.2 g/L,Replicate 1,Final VCC,20.3,5.55,-72.66009852216749,DECREASE,HIGH
+Glutamate 1.2 g/L,Replicate 1,Final Viability,96.98,92.7,-4.413281088884307,DECREASE,NORMAL
+Glutamate 1.2 g/L,Replicate 1,Final IgG,3.32,1.38,-58.43373493975904,DECREASE,HIGH
+Glutamate 1.2 g/L,Replicate 1,Final Glucose,7.31,15.22,108.20793433652534,INCREASE,HIGH
+Glutamate 1.2 g/L,Replicate 1,Final Lactate,0.29,1.4,382.7586206896552,INCREASE,HIGH
+Glutamate 1.2 g/L,Replicate 1,Final Glutamine,0.43,0.35,-18.6046511627907,DECREASE,MODERATE
+Glutamate 1.2 g/L,Replicate 1,Final Glutamate,0.11,2.68,2336.3636363636365,INCREASE,HIGH
+Glutamate 1.2 g/L,Replicate 2,Final VCC,20.3,7.19,-64.58128078817734,DECREASE,HIGH
+Glutamate 1.2 g/L,Replicate 2,Final Viability,96.98,95.0,-2.0416580738296597,DECREASE,NORMAL
+Glutamate 1.2 g/L,Replicate 2,Final IgG,3.32,1.48,-55.42168674698795,DECREASE,HIGH
+Glutamate 1.2 g/L,Replicate 2,Final Glucose,7.31,15.03,105.60875512995896,INCREASE,HIGH
+Glutamate 1.2 g/L,Replicate 2,Final Lactate,0.29,1.3,348.2758620689655,INCREASE,HIGH
+Glutamate 1.2 g/L,Replicate 2,Final Glutamine,0.43,0.55,27.906976744186057,INCREASE,MODERATE
+Glutamate 1.2 g/L,Replicate 2,Final Glutamate,0.11,2.35,2036.3636363636367,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final VCC,20.3,6.28,-69.06403940886699,DECREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final Viability,96.98,94.1,-2.9696844710249635,DECREASE,NORMAL
+Glutamate 2 g/L,Replicate 1,Final IgG,3.32,1.39,-58.13253012048193,DECREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final Glucose,7.31,16.74,129.0013679890561,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final Lactate,0.29,1.56,437.9310344827586,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final Glutamine,0.43,0.56,30.2325581395349,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 1,Final Glutamate,0.11,2.56,2227.2727272727275,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final VCC,20.3,6.58,-67.58620689655173,DECREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final Viability,96.98,95.4,-1.62920189729841,DECREASE,NORMAL
+Glutamate 2 g/L,Replicate 2,Final IgG,3.32,1.39,-58.13253012048193,DECREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final Glucose,7.31,17.46,138.85088919288648,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final Lactate,0.29,1.63,462.0689655172414,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final Glutamine,0.43,0.72,67.44186046511628,INCREASE,HIGH
+Glutamate 2 g/L,Replicate 2,Final Glutamate,0.11,2.18,1881.818181818182,INCREASE,HIGH
+Glucose 12 g/L,Replicate 1,Final VCC,20.3,23.35,15.024630541871923,INCREASE,MODERATE
+Glucose 12 g/L,Replicate 1,Final Viability,96.98,96.5,-0.4949474118374963,DECREASE,NORMAL
+Glucose 12 g/L,Replicate 1,Final IgG,3.32,3.9,17.469879518072293,INCREASE,MODERATE
+Glucose 12 g/L,Replicate 1,Final Glucose,7.31,6.11,-16.415868673050607,DECREASE,MODERATE
+Glucose 12 g/L,Replicate 1,Final Lactate,0.29,0.31,6.896551724137938,INCREASE,NORMAL
+Glucose 12 g/L,Replicate 1,Final Glutamine,0.43,0.47,9.302325581395344,INCREASE,NORMAL
+Glucose 12 g/L,Replicate 1,Final Glutamate,0.11,0.11,0.0,NO CHANGE,NORMAL
+Glucose 12 g/L,Replicate 2,Final VCC,20.3,21.23,4.581280788177338,INCREASE,NORMAL
+Glucose 12 g/L,Replicate 2,Final Viability,96.98,97.5,0.5361930294906124,INCREASE,NORMAL
+Glucose 12 g/L,Replicate 2,Final IgG,3.32,4.07,22.590361445783145,INCREASE,MODERATE
+Glucose 12 g/L,Replicate 2,Final Glucose,7.31,5.46,-25.3077975376197,DECREASE,MODERATE
+Glucose 12 g/L,Replicate 2,Final Lactate,0.29,0.32,10.344827586206906,INCREASE,MODERATE
+Glucose 12 g/L,Replicate 2,Final Glutamine,0.43,0.48,11.627906976744184,INCREASE,MODERATE
+Glucose 12 g/L,Replicate 2,Final Glutamate,0.11,0.08,-27.27272727272727,DECREASE,MODERATE
+Decreased Feed,Replicate 1,Final VCC,20.3,2.4,-88.17733990147784,DECREASE,HIGH
+Decreased Feed,Replicate 1,Final Viability,96.98,87.7,-9.56898329552485,DECREASE,NORMAL
+Decreased Feed,Replicate 1,Final IgG,3.32,1.7,-48.795180722891565,DECREASE,HIGH
+Decreased Feed,Replicate 1,Final Glucose,7.31,20.79,184.40492476060192,INCREASE,HIGH
+Decreased Feed,Replicate 1,Final Lactate,0.29,4.91,1593.1034482758623,INCREASE,HIGH
+Decreased Feed,Replicate 1,Final Glutamine,0.43,0.47,9.302325581395344,INCREASE,NORMAL
+Decreased Feed,Replicate 1,Final Glutamate,0.11,2.99,2618.1818181818185,INCREASE,HIGH
+Decreased Feed,Replicate 2,Final VCC,20.3,5.53,-72.75862068965516,DECREASE,HIGH
+Decreased Feed,Replicate 2,Final Viability,96.98,56.9,-41.328108888430606,DECREASE,HIGH
+Decreased Feed,Replicate 2,Final IgG,3.32,1.75,-47.28915662650602,DECREASE,HIGH
+Decreased Feed,Replicate 2,Final Glucose,7.31,19.37,164.97948016415873,INCREASE,HIGH
+Decreased Feed,Replicate 2,Final Lactate,0.29,4.54,1465.5172413793105,INCREASE,HIGH
+Decreased Feed,Replicate 2,Final Glutamine,0.43,0.63,46.51162790697675,INCREASE,HIGH
+Decreased Feed,Replicate 2,Final Glutamate,0.11,3.03,2654.5454545454545,INCREASE,HIGH
+pH 7.3 from Day 0,Replicate 1,Final VCC,16.84,17.99,6.828978622327783,INCREASE,NORMAL
+pH 7.3 from Day 0,Replicate 1,Final Viability,96.03,95.04,-1.030927835051541,DECREASE,NORMAL
+pH 7.3 from Day 0,Replicate 1,Final IgG,3.32,3.49,5.120481927710855,INCREASE,NORMAL
+pH 7.3 from Day 0,Replicate 1,Final Glucose,2.55,1.74,-31.76470588235294,DECREASE,HIGH
+pH 7.3 from Day 0,Replicate 1,Final Lactate,0.23,0.23,0.0,NO CHANGE,NORMAL
+pH 7.3 from Day 0,Replicate 1,Final Glutamine,0.68,0.53,-22.058823529411768,DECREASE,MODERATE
+pH 7.3 from Day 0,Replicate 1,Final Glutamate,0.07,0.0,-100.0,DECREASE,LOW-BASELINE
+pH 7.3 from Day 0,Replicate 2,Final VCC,16.84,17.04,1.1876484560570029,INCREASE,NORMAL
+pH 7.3 from Day 0,Replicate 2,Final Viability,96.03,96.93,0.9372071227741388,INCREASE,NORMAL
+pH 7.3 from Day 0,Replicate 2,Final IgG,3.32,3.41,2.710843373493985,INCREASE,NORMAL
+pH 7.3 from Day 0,Replicate 2,Final Glucose,2.55,2.42,-5.098039215686271,DECREASE,NORMAL
+pH 7.3 from Day 0,Replicate 2,Final Lactate,0.23,0.27,17.39130434782609,INCREASE,MODERATE
+pH 7.3 from Day 0,Replicate 2,Final Glutamine,0.68,0.61,-10.294117647058831,DECREASE,MODERATE
+pH 7.3 from Day 0,Replicate 2,Final Glutamate,0.07,0.03,-57.14285714285715,DECREASE,LOW-BASELINE
+pH 7.3 from Day 5,Replicate 1,Final VCC,16.84,20.49,21.67458432304037,INCREASE,MODERATE
+pH 7.3 from Day 5,Replicate 1,Final Viability,96.03,97.9,1.947308132875148,INCREASE,NORMAL
+pH 7.3 from Day 5,Replicate 1,Final IgG,3.32,3.5,5.421686746987957,INCREASE,NORMAL
+pH 7.3 from Day 5,Replicate 1,Final Glucose,2.55,1.53,-40.0,DECREASE,HIGH
+pH 7.3 from Day 5,Replicate 1,Final Lactate,0.23,0.26,13.043478260869565,INCREASE,MODERATE
+pH 7.3 from Day 5,Replicate 1,Final Glutamine,0.68,0.6,-11.764705882352953,DECREASE,MODERATE
+pH 7.3 from Day 5,Replicate 1,Final Glutamate,0.07,0.0,-100.0,DECREASE,LOW-BASELINE
+pH 7.3 from Day 5,Replicate 2,Final VCC,16.84,15.82,-6.057007125890734,DECREASE,NORMAL
+pH 7.3 from Day 5,Replicate 2,Final Viability,96.03,94.2,-1.9056544829740687,DECREASE,NORMAL
+pH 7.3 from Day 5,Replicate 2,Final IgG,3.32,3.43,3.313253012048203,INCREASE,NORMAL
+pH 7.3 from Day 5,Replicate 2,Final Glucose,2.55,2.03,-20.3921568627451,DECREASE,MODERATE
+pH 7.3 from Day 5,Replicate 2,Final Lactate,0.23,0.27,17.39130434782609,INCREASE,MODERATE
+pH 7.3 from Day 5,Replicate 2,Final Glutamine,0.68,0.58,-14.705882352941188,DECREASE,MODERATE
+pH 7.3 from Day 5,Replicate 2,Final Glutamate,0.07,0.09,28.57142857142855,INCREASE,LOW-BASELINE

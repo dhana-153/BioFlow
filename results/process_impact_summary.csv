@@ -1,0 +1,7 @@
+condition,high_deviations,moderate_deviations,normal_features,low_baseline_features,negative_deviations,positive_deviations,overall_impact
+Decreased Feed,12,0,2,0,5,7,HIGH
+Glutamate 2 g/L,12,0,2,0,4,8,HIGH
+Glutamate 1.2 g/L,10,2,2,0,5,7,HIGH
+pH 7.3 from Day 5,1,6,5,2,4,3,MODERATE
+pH 7.3 from Day 0,1,3,8,2,3,1,MODERATE
+Glucose 12 g/L,0,8,6,0,3,5,MODERATE

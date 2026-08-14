@@ -1,0 +1,15 @@
+filename,condition,replicate,rows,initial_vcc,max_vcc,final_vcc,max_viability,final_viability,max_diameter,final_diameter,initial_igg,max_igg,final_igg,igg_increase,initial_glucose,final_glucose,initial_lactate,final_lactate,initial_glutamine,final_glutamine,initial_glutamate,final_glutamate
+nu_1.1_1-glutamate-1.2-gl-15ml-bioreactor.csv,Glutamate 1.2 g/L,Replicate 1,9,0.26,5.61,5.55,98.9,92.7,21.1,21.1,0.26,1.38,1.38,1.1199999999999999,11.42,15.22,0.15,1.4,0.04,0.35,1.22,2.68
+nu_1.1_2-glutamate-1.2-gl-15ml-bioreactor.csv,Glutamate 1.2 g/L,Replicate 2,9,0.29,7.19,7.19,99.1,95.0,20.96,20.96,0.27,1.48,1.48,1.21,11.22,15.03,0.16,1.3,0.03,0.55,1.24,2.35
+nu_1.2_1-glutamate-2-gl-15ml-bioreactor.csv,Glutamate 2 g/L,Replicate 1,9,0.29,6.28,6.28,100.0,94.1,20.84,20.84,0.25,1.39,1.39,1.14,11.69,16.74,0.17,1.56,0.15,0.56,1.92,2.56
+nu_1.2_2-glutamate-2-gl-15ml-bioreactor.csv,Glutamate 2 g/L,Replicate 2,9,0.28,6.58,6.58,98.5,95.4,20.79,20.79,0.25,1.39,1.39,1.14,11.28,17.46,0.15,1.63,0.18,0.72,2.0,2.18
+nu_2_1-glucose-12-gl-15ml-bioreactor.csv,Glucose 12 g/L,Replicate 1,9,0.34,23.99,23.35,99.5,96.5,17.51,17.51,0.25,3.9,3.9,3.65,12.15,6.11,0.6,0.31,0.66,0.47,0.35,0.11
+nu_2_2-glucose-12-gl-15ml-bioreactor.csv,Glucose 12 g/L,Replicate 2,9,0.29,24.14,21.23,100.0,97.5,17.48,17.48,0.26,4.07,4.07,3.8100000000000005,12.75,5.46,0.62,0.32,0.65,0.48,0.41,0.08
+nu_3_1-decreased-feed-15ml-bioreactor.csv,Decreased Feed,Replicate 1,9,0.28,9.98,2.4,99.2,87.7,21.24,21.24,0.25,1.96,1.7,1.45,14.3,20.79,0.74,4.91,0.74,0.47,0.39,2.99
+nu_3_2-decreased-feed-15ml-bioreactor.csv,Decreased Feed,Replicate 2,9,0.27,9.59,5.53,98.9,56.9,20.49,20.07,0.26,1.99,1.75,1.49,14.28,19.37,0.8,4.54,0.68,0.63,0.39,3.03
+nu_reference-ambr15-standard-process-15ml-bioreactor.csv,Nutrient Reference,Reference,9,0.31,26.74,20.3,99.33,96.98,17.36,17.36,0.27,3.32,3.32,3.05,6.4,7.31,0.49,0.29,0.72,0.43,0.39,0.11
+ph_0_1-ph7.3-from-day-0-15ml-bioreactor.csv,pH 7.3 from Day 0,Replicate 1,13,0.31,23.81,17.99,99.69,95.04,18.65,18.65,0.01,3.49,3.49,3.4800000000000004,5.71,1.74,0.14,0.23,0.76,0.53,0.35,0.0
+ph_0_2-ph7.3-from-day-0-15ml-bioreactor.csv,pH 7.3 from Day 0,Replicate 2,13,0.33,22.53,17.04,99.69,96.93,18.69,18.69,0.01,3.41,3.41,3.4000000000000004,5.62,2.42,0.14,0.27,0.78,0.61,0.36,0.03
+ph_5_1-ph7.3-from-day-5-15ml-bioreactor.csv,pH 7.3 from Day 5,Replicate 1,13,0.32,22.64,20.49,99.69,97.9,18.43,18.43,0.01,3.5,3.5,3.49,5.82,1.53,0.14,0.26,0.78,0.6,0.35,0.0
+ph_5_2-ph7.3-from-day-5-15ml-bioreactor.csv,pH 7.3 from Day 5,Replicate 2,13,0.32,21.35,15.82,100.0,94.2,18.83,18.83,0.01,3.43,3.43,3.4200000000000004,5.75,2.03,0.14,0.27,0.77,0.58,0.35,0.09
+ph_reference-standard-process-in-15ml-bioreactor.csv,pH Reference,Reference,13,0.3,24.86,16.84,99.66,96.03,18.11,18.11,0.01,3.32,3.32,3.31,5.76,2.55,0.14,0.23,0.77,0.68,0.35,0.07
